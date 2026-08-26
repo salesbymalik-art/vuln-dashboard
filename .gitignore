@@ -1,0 +1,5 @@
+scan_output.json
+scan_log.txt
+__pycache__/
+*.pyc
+.env
